@@ -1,0 +1,13 @@
+langgraph is the same aas langchaion ut only in langgrpah we can  make multiple agrnts run together (agents as if tools)
+eg:- 
+    swiggy app in which u have track ordertoo ,refund/return order /query option and blah blah blah 
+
+u can plot langgraphs in a graph structure of way but not langchain
+
+    langgraph:- 
+        (i)single agent 
+        (ii) multi agent 
+        (iii) supervisor  (one agent monitor how others r doing)
+
+    in langgraph there is a process snamed STATE in this evrything is stotred the flow of the langgraph the decisons taken at the node and what not 
+    and to maintain this STATE we use pydANTIC libraarhy    

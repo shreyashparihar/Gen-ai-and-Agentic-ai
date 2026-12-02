@@ -1,0 +1,31 @@
+for rag pipelines what happenss is that we cannot send pdfs images n other directlt to llm casue it will casue heavy costing 
+so we build rag pipelines for it it works as :-
+1) document/data loading then 2) split the docs in chunks 3) converted to vector embeddings 4) vector db -> those vector embeddings are stored in vector db 
+
+vector is nothing but numbers and all 
+
+so whenever a user asks a query the llm uses rag pipelines to acces the vector db and find the most similar chunks/vectors
+also note that the quesry is also broken into chunks converted to vector embeddings and then searched for asneers in vector db 
+
+we search in vector db (the queries) by similarity search (cosine similarity)
+AND THEN SEND THE QUERY AND THE DATA WE FOUND USING SMILAIRT SEARCH TO THE LLM whichj will use both and will generate us a answer 
+
+
+rag vs agebtic rag :
+    rag = it takes up 1 question ans=d apply similarity search n then wh=ith thoseamtched vectors along with que=estions send it to llm and in order we get the response for it 
+    
+    flaw:- what if we asked some qustin which r on diff pages on the pfg then the similairty search will search the entire questions and will return the chunks to most releatred one only so highly possible tht it gives response to only 1 of the multiquery we asked thus agentic rag systems came into vision
+
+
+    agentic rag - it can do wjat rag cannot it can search for multiqueries it can also search in multiple vector databases instead of 1 as in rag ,the diagram/flow is in data folder of this file 
+
+
+
+To make a rag pipeline usually fllow these stes :-
+    load the documents
+    split into chunks 
+    mke embeddings
+    vector db
+    create agent (use tools)
+
+    create pieplines :- splitter | llm like that

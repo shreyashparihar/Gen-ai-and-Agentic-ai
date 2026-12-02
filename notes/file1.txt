@@ -1,0 +1,43 @@
+G - generative
+P - pretrained
+t - transformer  (attention mechanism -> relationship btn words)
+
+TOKENS and tokenization :-
+tokens - list of numbers assigned to the words which r broken down
+
+
+Langchains = basically ek framework by whch we can run multiple llm moedel together \
+langchain --> gen ai
+langgraph --> agentic ai (used for multiple models)
+langsmith --> claude pr uplode krne ke liye use krte 
+
+to know about components of langchain visit = 
+https://www.youtube.com/watch?v=wW8qqCiCEMI&list=PLUhY5ME1VdItcTMnzYakPdYJWorU6IdKk&index=6
+
+
+prompts:
+1: static prompts:-we paasss a list of prompts which is a combn of tuples 
+    2 arguments we pass in ach tuple:-
+        i: system prompts:- like that u r a senior python developer
+        ii: user prompt:- like how to print a array
+    
+    eg:- 
+    prompt = [
+        ("system" , "you are a senior python developer),
+        ("user","how to print a array)
+    ]
+
+    we can aslo pass dictionary instead of tuples eg:-
+    prompts = [
+        {"role":"system" , "content":"you are a translator and translates inputs from english to hindi"},
+        {"role":"user" , "hi my name is shreyash and i love to playcricket"}
+    ]
+
+2: dynamic prompts:-(also know as prompts template)
+    like everytime we cannot make the saem prompst again n again it is possible ki we just have to change 1 ir 2 things in a prompt for that thing we cannot use static prompting ans thus dynamic prompting is used 
+    eg:-
+        prompts = [
+        {"role":"system" , "content":"you are a translator and translates inputs from english to {language}"},
+        {"role":"user" , "{query}"}
+    ]
+

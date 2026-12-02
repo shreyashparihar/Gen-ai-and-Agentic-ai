@@ -1,0 +1,32 @@
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+env/
+envrmnt/
+vt/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large local databases / vector stores
+qdrant_storage/
+
+# Logs
+*.log

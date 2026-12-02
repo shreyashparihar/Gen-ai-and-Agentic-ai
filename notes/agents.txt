@@ -1,0 +1,12 @@
+what are agents :-
+they are a combinations of thing slike :-
+prompts llms and tools 
+
+the ai does know how to do things but it wonmt doo but if we prvide it somme resources like what it needs to do that thing , those resources are known as agents/tools
+
+how to make tools :-
+    i:  ull have to use tool decorator -> @tool
+    ii: laso ull have to use docstring which is made of """   """ (inside 3 ")
+
+    whats docstring :- it tells llm what itdoes , eg - that the func adds 2 integers or whatever 
+    it alsi have args (the arguments whioch is there ) eg- a:number one    b - number two 
